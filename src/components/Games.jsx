@@ -3,7 +3,7 @@ import Navbar from "./Navbar";
 
 const Games = () => {
   return (
-    <div className="bg-gradient-to-br from-[#04703d] to-black min-h-screen overflow-hidden">
+    <div className="bg-linear-to-br from-[#04703d] to-black min-h-screen overflow-hidden">
       <Navbar />
 
       <div className="flex flex-col max-w-7xl mx-auto mb-15 px-5 py-0 gap-10">

@@ -5,7 +5,7 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="w-full bg-transparent relative z-50">
+    <nav className="w-full bg-transparent relative z-80">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
         <img src="/images/logo.png" alt="Ben 10 Logo" className="w-30" />
@@ -42,11 +42,11 @@ const Navbar = () => {
       {/* Mobile Menu */}
       {menuOpen && (
         <ul className="lg:hidden fixed top-0 right-0 h-full w-1/2 bg-black flex flex-col items-center justify-center gap-6 text-white font-['Orbitron']">
-          <li onClick={() => setMenuOpen(false)}>Home</li>
-          <li onClick={() => setMenuOpen(false)}>Aliens</li>
-          <li onClick={() => setMenuOpen(false)}>Episodes</li>
-          <li onClick={() => setMenuOpen(false)}>Games</li>
-          <li onClick={() => setMenuOpen(false)}>About</li>
+          <Link to={"/"}><li onClick={() => setMenuOpen(false)}>Home</li></Link>
+          <Link to={"/alien"}><li onClick={() => setMenuOpen(false)}>Aliens</li></Link>
+          <Link to={"/episodes"}><li onClick={() => setMenuOpen(false)}>Episodes</li></Link>
+          <Link to={"/games"}><li onClick={() => setMenuOpen(false)}>Games</li></Link>
+          <Link to={"/about"}><li onClick={() => setMenuOpen(false)}>About</li></Link>
         </ul>
       )}
     </nav>
